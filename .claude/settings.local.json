@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\nodejs\" -ErrorAction SilentlyContinue; Get-ChildItem \"C:\\\\Program Files \\(x86\\)\\\\nodejs\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:APPDATA\\\\npm\" -ErrorAction SilentlyContinue | Select-Object -First 5)",
+      "PowerShell($env:PATH = \"C:\\\\Program Files\\\\nodejs;\" + $env:PATH; npm --version)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Read(//c/Users/DELL/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/eb057a3e-d325-431e-ae62-b739f5d9f06a/6cfcc1f0-9b1a-443a-91dc-ed40bb8d3114/skills/docx/**)",
+      "Bash(extract-text \"C:\\\\Users\\\\DELL\\\\Downloads\\\\CREDENCIALES DE ACCESO.docx\")"
+    ]
+  }
+}
